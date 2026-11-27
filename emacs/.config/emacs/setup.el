@@ -163,4 +163,6 @@
   :ensure t
   :hook (server-after-make-frame-hook . frames-only-mode))
 
+(setenv "TERM" "xterm-256color")
+
 ;;; setup.el ends here
