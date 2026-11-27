@@ -9,6 +9,8 @@
   (setenv "SSH_AUTH_SOCK" (getenv "SSH_AUTH_SOCK"))
   (setenv "GIT_ASKPASS" "")
   (setq magit-log-arguments '("--graph" "--oneline" "--decorate" "--color"))
+  (setq magit-display-buffer-function
+        #'magit-display-buffer-same-window-except-diff-v1)
   :config
   ;; Keybindings inside magit buffers
   (define-key magit-mode-map (kbd "M-p") 'magit-section-backward-sibling)
