@@ -14,8 +14,8 @@ alias vpns='nmcli con show --active | grep wg'
 
 alias shredd='shred -uz --iterations=10'
 
-alias tarzip='tar -czf'
-alias untar='tar -xvf'
+alias tarzip='tar -I pigz -cf'
+alias untar='tar -I pigz -xvf'
 
 alias mnt='~/Tools/open-and-mnt.sh'
 alias eject='~/Tools/eject-drive.sh'
